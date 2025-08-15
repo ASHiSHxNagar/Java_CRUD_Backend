@@ -39,6 +39,7 @@ Follow these steps to set up and run the FullStackApp locally:
 
    ```bash
    git clone https://github.com/arjungautam1/fullstack-backend.git
+   make sure you create .mvn name folder and put wrapper folder inside it ok like .mvn/wrapper 
 
 1. Clone the Frontend repository:
 
